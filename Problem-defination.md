@@ -58,7 +58,7 @@ we have to form a rangoli making machine for a  boy who is going to take part in
 ##### constrains
 1. max price 4000.
 2. area it covered will be of 2 2 feet-sq.
-3. Dimension of the machine is 30*20*15 cubic cm.
+3. Dimension of the machine is 30x20x15 cubic cm.
 4. weight of the machine is 2 kg (approx).
 
 
