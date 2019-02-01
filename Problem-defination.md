@@ -54,5 +54,21 @@ Rangoil formation|***|1|1|1|3
 
 ## problem defination version 1.1
 
-we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine 
+we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine which has to form a proper rangoli ,it can be use by all age people easily,it has to be portable ,it has to take less time then those rangoli which is formed mannually.
+
+##### constrain
+1. max price 4000.
+2. area it covered will be of 2 2 feet-sq.
+3. Dimension of the machine is 30 20 15 cm cubic.
+4. weight of the machine is 2kg (approx).
+5. It has to form at least 2 types of rangoli.
+
+## problem defination version 1.2
+
+
+we have to form a rangoli making machine for a boy who is going to take part in Rangoli comptition to show his talent of creating Rangoli with a robotic machine which form a proper rangoli, can be use by all age group peoples ,it has to be portable , it has to take less time then those then those which are formed mannualy. Its cost cannot be greater than 4000 rupee,its dimensions will be of 30 cm * 20 *15 cm cubic. its weight will be of 2kg approx,It has to form at least 2 types of desire rangoli And at last it has to cover at least 2 cross 2 feet-sq.
+
+
+
+
 
