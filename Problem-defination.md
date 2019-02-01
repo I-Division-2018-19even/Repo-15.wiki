@@ -28,7 +28,31 @@ observation from basic.survey|requirement
 
 
 #### objectives
+sl.No|objectives
+-----|----------
+01|It has to form Rangoli
+02|It will be portable
+03|It must be esay to use and stable
+04|Time consuming must be less
+
+#### pair-wise comparison chart (PCC)
+
+Objective|Rangoli formation|easy to use|portable|less time consuming|total
+---------|-----------------|-----------|--------|-------------------|-----
+portable|0|0|***|1|1
+easy to use|0|***|1|1|2
+less time consuming|0|0|0|***|0
+Rangoil formation|***|1|1|1|3
 
 
+##### objectives in rank wise decreasing order
 
+1. Rangoli formation
+2. easy to use
+3. portable
+4. less time consuming
+
+## problem defination version 1.1
+
+we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine 
 
