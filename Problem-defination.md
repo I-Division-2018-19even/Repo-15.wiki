@@ -9,7 +9,7 @@ Q.no|Question|ans of the question|type
 3.|Is it user friendly mean can be control by all age peoples?|yes even children can also use it|objective
 4.|Is it portable?|yes it is portable|objective
 6.|For what purpose people use machine?|it is generally user for traditional art for drawing rangoli|objective
-7.|How many different type of rangoli design it is going to form?|3 is guess|constraint
+7.|How many different type of rangoli design it is going to form?|3 i guess|constraint
 8.|what is the max current supply it takes?|i guess 3 watt|constraint
 9.|what is the size of area it covers to form rangoli?|no idea sir ji|constraint
 10.|what are the max price of machine?|please do not exceed it from 4000|constraint
