@@ -9,12 +9,12 @@ Q.no|Question|ans of the question|type
 3.|Is it user friendly mean can be control by all age peoples?|yes even children can also use it|objective
 4.|Is it portable?|yes it is portable|objective
 6.|For what purpose people use machine?|it is generally user for traditional art for drawing rangoli|objective
-7.|How many different type of rangoli design it is going to form?|3 is guess|constrain
-8.|what is the max current supply it takes?|i guess 3 watt|constrain
-9.|what is the size of area it covers to form rangoli?|no idea sir ji|constrain
-10.|what are the max price of machine?|please do not exceed it from 4000|constrain
-11.|what is the dimension of the machine?|it is of x*y*z inches (approx)|constrain
-12.|what is the weight of the machine?|it is of max 2 kg |constrain
+7.|How many different type of rangoli design it is going to form?|3 is guess|constraint
+8.|what is the max current supply it takes?|i guess 3 watt|constraint
+9.|what is the size of area it covers to form rangoli?|no idea sir ji|constraint
+10.|what are the max price of machine?|please do not exceed it from 4000|constraint
+11.|what is the dimension of the machine?|it is of x*y*z inches (approx)|constraint
+12.|what is the weight of the machine?|it is of max 2 kg |constraint
 13.|what is the role of the user?|user should be able to select rangoli pattern from the code is inserted|function
 14.|what is the interection of machine with code?|it can able to sketch the pattern inserted in the code|function
 15.|what happen when we need to change colour?|user can able to select colour with which rangoli has to be made|function
