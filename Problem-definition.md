@@ -2,22 +2,21 @@
 ## Need statement
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
 
-Q.no|Question|ans of the question|type
+Q.no|QUESTION|ANSWER|TYPE
 ----|--------|-------------------|----
-1.|Does it takes less time than manual drawing?|yes it takes less time than manual drawing|objective
-2.|Is it an automated machine ?|yes it is an automated machine|objective
-3.|Is it user friendly(can it  be controlled by people of all ages)?|yes everyone above 10 years can use it|objective
-4.|Is it portable?|yes it is portable.|objective
+1.|Does it takes less time than manual drawing?|it takes less time than manual drawing|objective
+2.|Is it an automated machine ?|it is an automated machine|objective
+3.|Is it user friendly(can it  be controlled by people of all ages)?|everyone above 10 years can use it|objective
+4.|Is it portable?|it is portable.|objective
 6.|For what purpose people use the machine?|it is generally used for traditional drawing of rangoli|objective
 7.|How many different type of rangoli design it is going to form?|it must form any rangoli design that user wants|constraint
-8.|what is the max current supply it takes?|it can be 3w|constraint
-9.|what is area it covers to form rangoli?|2 x 2 feet|constraint
-10.|what are the max price of machine?|It should not exceed 4000 rupees|constraint
-11.|what is the dimension of the machine?|it dimension should be close to 30x20x15 cm(approx)|constraint
-12.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
-13.|what is the role of the user?|user should be able to select pre-installed color by pressing any three buttons.|function
-14.|what is the interaction of machine with code?|it can able to sketch the pattern inserted in the code|function
-15.|how do u want to change color?|user must b able to select color by pressing the buttton. |function
+8.|what is area it covers to form rangoli?|2 x 2 feet|constraint
+9.|what are the max price of machine?|It should not exceed 4000 rupees|constraint
+10.|what is the dimension of the machine?|it dimension should be close to 30x20x15 cm(approx)|constraint
+11.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
+12.|what is the role of the user?|user should be able to select pre-installed color by pressing any three buttons.|function
+13.|what is the interaction of machine with code?|it can able to sketch the pattern inserted in the code|function
+14.|how do u want to change color?|user must b able to select color by pressing the buttton. |function
 
 ### basic survey ,customer interaction and requirements
 
