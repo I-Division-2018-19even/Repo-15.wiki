@@ -24,7 +24,12 @@ Q.no|Question|ans of the question|type
 
 observation from basic.survey|requirement
 -----------------------------|-----------
-In rangoli making people give their most of their time|we need fast and less time consuming machine.
+In rangoli making people give most of their time.|we need a machine which works quicker than the manual one.
+Need for a machine which looks good externally. | construct the machine with proper dimensions and cover it with light metal.
+There should be a machine which has to be operated without any difficulty. | Model it in such a way that it is semi-automated so that human interference is considerably less.
+
+
+
 
 
 
