@@ -13,7 +13,7 @@ Q.no|Question|ans of the question|type
 8.|what is the max current supply it takes?|it can be 3w|constraint
 9.|what is area it covers to form rangoli?|2 x 2 feet|constraint
 10.|what are the max price of machine?|It should not exceed 4000 rupees|constraint
-11.|what is the dimension of the machine?|it dimension should be close to 30*20*15 cm(approx)|constraint
+11.|what is the dimension of the machine?|it dimension should be close to 30x20x15 cm(approx)|constraint
 12.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
 13.|what is the role of the user?|user should be able to select pre-installed color by pressing any three buttons.|function
 14.|what is the interaction of machine with code?|it can able to sketch the pattern inserted in the code|function
