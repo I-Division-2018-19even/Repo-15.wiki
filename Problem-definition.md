@@ -74,10 +74,11 @@ we have to form a rangoli making machine for a  boy who is going to take part in
 we have to form a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which form a proper rangoli, can be use by all age group peoples ,it has to be portable , it has to take less time then those then those which are formed manually. Its cost cannot be greater than 4000 rupee,its dimensions will be of 30 cm * 20 *15 cm cubic. its weight will be of 2 kg approx,It has to form at least 2 types of desire rangoli And at last it has to cover at least 2x2 feet-sq.
 
 ##### Function :
-1. Machine is capable of forming the pattern according to according to customer's intrest.
+1. Machine is capable of forming the pattern according to according to customer's choice.
 2. Is capable of receiving the signal (wireless).
 3. Machine can switch between different colors.
 4. If rangoli is completed in one of the container it must give a beep.
+5. The machine has the capability of drawing accurately on flat land.
 ## problem definition version 1.3
  we have to form a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which form a proper rangoli, which can be use by all age group peoples ,it has to be portable , it has to take less time then those then those which are formed manually. Its cost cannot be greater than 4000 rupee,its dimensions will be of 30 cm * 20 *15 cubic cm. its weight will be of 2 kg approx,It has to form at least 2 types of desire rangoli And at last it has to cover at least 2 cross 2 feet-sq.machine can be able to form patter that is in code and user can select the pattern which has to design,user can move machine according to its will and machine can able to switch to different color.
 
