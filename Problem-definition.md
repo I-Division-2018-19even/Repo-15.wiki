@@ -44,7 +44,8 @@ s l .No|objectives
 2. Should be easy to use.
 3. Must be a portable one.
 4. Has to be good looking one.
-5. It must be interactive.
+5. It has to be interactive.
+6. It has to compatible.
 #### pair-wise comparison chart (PCC)
 
 Objective|Rangoli formation|easy to use|portable|less time consuming|total
@@ -53,10 +54,6 @@ portable|0|0|***|1|1
 easy to use|0|***|1|1|2
 less time consuming|0|0|0|***|0
 Rangoli formation|***|1|1|1|3
-
-
-##### objectives in rank wise decreasing order
-1. should be affordable
 
 
 
