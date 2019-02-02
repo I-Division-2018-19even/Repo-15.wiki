@@ -24,6 +24,11 @@ Q.no|Question|ans of the question|type
 
 observation from basic.survey|requirement
 -----------------------------|-----------
+In rangoli making people give their most of their time|we need fast and less time consuming machine.
+
+
+
+
 
 
 
