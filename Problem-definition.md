@@ -6,19 +6,19 @@ Q.no|QUESTION|ANSWER|TYPE
 ----|--------|-------------------|----
 1.|Does it takes less time than manual drawing?|it takes less time than manual drawing|objective
 2.|Is it an automated machine ?|it is an automated machine|objective
-3.|Is it user friendly(can it  be controlled by people of all ages)?|everyone above 10 years can use it|objective
+3.|Is it user-friendly (can it  be controlled by people of all ages)?|everyone above 10 years can use it|objective
 4.|Is it portable?|it is portable.|objective
 6.|For what purpose people use the machine?|it is generally used for traditional drawing of rangoli|objective
-7.|How many different type of rangoli design it is going to form?|it must form any rangoli design that user wants|constraint
-8.|what is area it covers to form rangoli?|2 x 2 feet-sq|constraint
-9.|what are the max price of machine?|It should not exceed 4000 rupees|constraint
+7.|How many different types of rangoli design it is going to form?|it forms any rangoli design that user wants|constraint
+8.|what is the area it covers to form rangoli?|2 x 2 feet-sq|constraint
+9.|what are the max price of the machine?|It should not exceed 4000 rupees|constraint
 10.|what is the dimension of the machine?|it dimension should be close to 30x20x15 cm(approx)|constraint
 11.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
-12.|what is the role of the user?|user should be able to select pre-installed color by pressing any three buttons.|function
-13.|what is the interaction of machine with code?|it can able to sketch the pattern inserted in the code|function
-14.|how do u want to change color?|user must b able to select color by pressing the buttton. |function
+12.|what is the role of the user?|user should be able to select a pre-installed colour by pressing any three buttons.|function
+13.|what is the interaction of machine with the code?|it can able to sketch the pattern inserted in the code|function
+14.|how do u want to change colour?|user must b able to select a colour by pressing the buttton. |function
 
-### basic survey ,customer interaction and requirements
+### basic survey, customer interaction and requirements
 
 
 observation from basic.survey|requirement
@@ -59,19 +59,19 @@ Rangoli formation|***|1|1|1|3
 
 ## problem definition version 1.1
 
-we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine which has to form a proper rangoli ,it can be use by all age people easily,it has to be portable ,it has to take less time then those rangoli which is formed manually.
+we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine which has to form a proper rangoli ,it can be used by all age people easily,it has to be portable ,it has to take less time than that rangoli which is formed manually.
 
 ##### constrains
 1. max price of 4000 rupees.
 2. area it covered will be of 2x2 feet-sq.
-3. Dimension of the machine is 30x20x15 cubic cm.
+3. Dimensions of the machine are 30x20x15 cubic cm.
 4. weight of the machine is 2 kg (approx).
 
 
 ## problem definition version 1.2
 
 
-we have to form a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which form a proper rangoli, can be use by all age group peoples ,it has to be portable , it has to take less time then those then those which are formed manually. Its cost cannot be greater than 4000 rupee,its dimensions will be of 30 cm * 20 *15 cm cubic. its weight will be of 2 kg approx,It has to form at least 2 types of desire rangoli And at last it has to cover at least 2x2 feet-sq.
+we have to form a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which forms a proper design, can be used by people of age above 10 years ,it has to be portable , it has to take less time then those then those which are formed manually. Its cost cannot be greater than 4000 rupee,its dimensions will be of 30 cm * 20 *15 cm cubic. its weight will be of 2 kg approx,It has to form at least 2 types of desire rangoli And at last it has to cover at least 2x2 feet-sq.
 
 ##### Function :
 1. Machine is capable of forming the pattern according to according to customer's choice.
