@@ -16,7 +16,7 @@ Q.no|QUESTION|ANSWER|TYPE
 11.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
 12.|what is the role of the user?|The user should be able to select a pre-installed colour by pressing any three buttons.|function
 13.|what is the interaction of machine with the code?|it can able to sketch the pattern inserted in the code|function
-14.|how do u want to change colour?|user must b able to select a colour by pressing the buttton. |function
+14.|how do u want to change colour?|user must b able to select a colour by pressing the button. |function
 
 ### basic survey, customer interaction and requirements
 
@@ -65,7 +65,7 @@ we have to form a rangoli making machine for a  boy who is going to take part in
 1. max price of 4000 rupees.
 2. The area it covered will be of 2x2 feet-sq.
 3. Dimensions of the machine are 30x20x15 cubic cm.
-4.The weight of the machine is 2 kg (approx).
+4. The weight of the machine is 2 kg (approx).
 
 
 ## problem definition version 1.2
