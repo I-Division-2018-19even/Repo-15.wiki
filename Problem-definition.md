@@ -41,19 +41,19 @@ There should be a machine which has to be operated without any difficulty. | Mod
 s l .No|objectives
 -----|----------
 1. It must be affordable.
-2. Should be easy to use.
+2. Should be less time consuming
 3. Must be a portable one.
-4. Has to be good looking one.
-5. It has to be interactive.
-6. It has to compatible.
+4. Has to be attractive.
+5. It has to compatible.
 #### pair-wise comparison chart (PCC)
 
-Objective|Rangoli formation|easy to use|portable|less time consuming|total
----------|-----------------|-----------|--------|-------------------|-----
-portable|0|0|***|1|1
-easy to use|0|***|1|1|2
-less time consuming|0|0|0|***|0
-Rangoli formation|***|1|1|1|3
+Objective|attractive|affordable|compatibility|portable|less time consuming|total
+---------|-----------|-----------|-------------|--------|-------------------|-----
+attractive|***|0|0|0|0|0
+affordable|1|***|1|1|1|4
+compatibility|1|0|***|0|0|1
+portable|1|0|1|***|0|2
+less time consuming|1|0|1|1|***|3
 
 
 
