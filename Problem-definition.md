@@ -86,7 +86,7 @@ We have to design a rangoli making machine for a boy who is going to take part i
 1. The machine is capable of forming the pattern according to according to the customer's choice.
 2. Is capable of receiving the signal (wireless).
 3. The machine can switch between different colours.
-4. If rangoli is completed in one of the containers it must give a beep.
+4. If rangoli is completed in one of the containers it giveS a beep.
 5. The machine has the capability of drawing accurately on flat land.
 ## Problem definition version  1.3
  we have to design a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which has to be affordable ,which has to be less time consuming ,it has to be portable and compatible, it has to good looking.All people above age of 10 can use this machine with ease.Its cost cannot exceed 4000 rupees, its dimensions will be of 30 * 20 *15 cubic-cm. its weight will be of 2 kg approx, It has to form a rangoli design according to the user's desire. And it has to cover an area of 2 x 2 feet-sq. The machine must be controlled from a definite distance by receiving the signal , which can sketch on a flat land and user can select the pattern which the machine has to draw, the user can move machine according to his will, machine is able to switch between different colours out of the three (or) two which are pre-installed and give a signal(indication) when rangoli is over in one of the container.
