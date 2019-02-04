@@ -52,13 +52,13 @@ s l .No|objectives
 1.|It must be affordable.
 2.|Should be less time consuming
 3.| Must be a portable one.
-4.| Has to be attractive.
+4.| Has to be good-looking.
 5.|It has to compatible.
 #### pair-wise comparison chart (PCC)
 
-Objective|attractive|affordable|compatibility|portable|less time consuming|total
+Objective|good-looking|affordable|compatibility|portable|less time consuming|total
 ---------|-----------|-----------|-------------|--------|-------------------|-----
-attractive|***|0|0|0|0|0
+good-looking|***|0|0|0|0|0
 affordable|1|***|1|1|1|4
 compatibility|1|0|***|0|0|1
 portable|1|0|1|***|0|2
@@ -68,7 +68,7 @@ less time consuming|1|0|1|1|***|3
 
 ## problem definition version 1.1
 
-we have to design a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine at an affordable price  ,it can be used easily by everyone above age of 10 years,it has to be a good-looking one ,it has to be a portable and also a compatible one ,it has to consume less time than that rangoli which is formed manually.
+we have to design a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine at an affordable price  ,it has to be less time consuming than that of rangoli which is formed manually ,it has to be a portable and also a compatible one .It has to be good-looking
 
 ##### constraints
 1. max price of 4000 rupees.
