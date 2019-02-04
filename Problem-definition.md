@@ -4,8 +4,8 @@
 ### * Team members
 1. Arigela Sri Akhil.[906]
 2. Ashutosh kumar bajaj.[912]
-3. Basavaraj .[949]
-4. Aravind chavan.[945]
+3. Basavaraj.[949]
+4. Aravind S chavan.[945]
 * Client Name-Raghu Sir
 ## Need statement
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
