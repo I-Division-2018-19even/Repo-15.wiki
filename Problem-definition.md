@@ -1,6 +1,6 @@
 # Problem definition
 ## Team details
-* Team no : 15
+ TEAM NO:15
 ###  Team members
 1. Arigela Sri Akhil.[906]
 2. Ashutosh kumar bajaj.[912]
