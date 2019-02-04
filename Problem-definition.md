@@ -39,12 +39,12 @@ There should be a machine which has to be operated without any difficulty. | Mod
 
 #### objectives
 s l .No|objectives
------|----------
-1. It must be affordable.
-2. Should be less time consuming
-3. Must be a portable one.
-4. Has to be attractive.
-5. It has to compatible.
+-------|----------
+1.|It must be affordable.
+2.|Should be less time consuming
+3.| Must be a portable one.
+4.| Has to be attractive.
+5.|It has to compatible.
 #### pair-wise comparison chart (PCC)
 
 Objective|attractive|affordable|compatibility|portable|less time consuming|total
