@@ -16,15 +16,15 @@ Q.no|QUESTION|ANSWER|TYPE
 2.|Is it an automated machine?|It is an automated machine|objective
 3.|Is it user-friendly (can it  be controlled by people of all ages)?|Everyone above 10 years can use it|objective
 4.|Is it portable?|it is portable.|objective
-6.|For what purpose people use the machine?|it is generally used for traditional drawing of rangoli|objective
-7.|How many different types of rangoli design it is going to form?|it forms any rangoli design that user wants|constraint
-8.|what is the area it covers to form rangoli?|2 x 2 feet-sq|constraint
-9.|what are the max price of the machine?|It should not exceed 4000 rupees|constraint
-10.|what is the dimension of the machine?|it dimension should be close to 30x20x15 cm(approx)|constraint
-11.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
-12.|what is the role of the user?|The user should be able to select a pre-installed colour by pressing any three buttons.|function
-13.|what is the interaction of machine with the code?|it can able to sketch the pattern according to user's will|function
-14.|how do you want to change colour?|user must b able to select a colour by pressing the button. |function
+6.|For what purpose people use the machine?|It is generally used for traditional drawing of rangoli|objective
+7.|How many different types of rangoli design it is going to form?|It forms any rangoli design that user wants|constraint
+8.|What is the area it covers to form rangoli?|2 x 2 feet-sq|constraint
+9.|What are the max price of the machine?|It should not exceed 4000 rupees|constraint
+10.|What is the dimension of the machine?|It dimension should be close to 30x20x15 cm(approx)|constraint
+11.|What is the weight of the machine?|It should  be maximum 2 kg |constraint
+12.|What is the role of the user?|The user should be able to select a pre-installed colour by pressing any three buttons.|function
+13.|What is the interaction of machine with the code?|It can able to sketch the pattern according to user's will|function
+14.|How do you want to change colour?|User must b able to select a colour by pressing the button. |function
 
 ### basic survey, customer interaction and requirements
 
