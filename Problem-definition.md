@@ -12,7 +12,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 Q.no|QUESTION|ANSWER|TYPE
 ----|--------|-------------------|----
-1.|Does it take less time than manual drawing?|it takes less time than manual drawing|objective
+1.|Does it take less time than manual drawing?|It takes less time than manual drawing|objective
 2.|Is it an automated machine?|It is an automated machine|objective
 3.|Is it user-friendly (can it  be controlled by people of all ages)?|Everyone above 10 years can use it|objective
 4.|Is it portable?|it is portable.|objective
