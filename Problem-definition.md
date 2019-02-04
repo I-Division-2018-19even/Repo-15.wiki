@@ -15,7 +15,7 @@ Q.no|QUESTION|ANSWER|TYPE
 10.|what is the dimension of the machine?|it dimension should be close to 30x20x15 cm(approx)|constraint
 11.|what is the weight of the machine?|it should  be maximum 2 kg |constraint
 12.|what is the role of the user?|The user should be able to select a pre-installed colour by pressing any three buttons.|function
-13.|what is the interaction of machine with the code?|it can able to sketch the pattern inserted in the code|function
+13.|what is the interaction of machine with the code?|it can able to sketch the pattern according to user's will|function
 14.|how do you want to change colour?|user must b able to select a colour by pressing the button. |function
 
 ### basic survey, customer interaction and requirements
