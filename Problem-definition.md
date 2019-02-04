@@ -25,6 +25,7 @@ Q.no|QUESTION|ANSWER|TYPE
 12.|What is the role of the user?|The user should be able to select a pre-installed colour by pressing any three buttons.|function
 13.|What is the interaction of machine with the code?|It can able to sketch the pattern according to user's will|function
 14.|How do you want to change colour?|User must b able to select a colour by pressing the button. |function
+15.|How does the machine work?|it is capable of receiving wireless signals and move accordingly|function
 
 ### basic survey, customer interaction and requirements
 
