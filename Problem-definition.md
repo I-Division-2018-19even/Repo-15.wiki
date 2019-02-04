@@ -59,7 +59,7 @@ less time consuming|1|0|1|1|***|3
 
 ## problem definition version 1.1
 
-we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine to from a proper design ,it can be used easily by everyone above age of 10 years,it has to be a good-looking one ,it has to be a portable one ,it has to consume less time than that rangoli which is formed manually.
+we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine at an  ,it can be used easily by everyone above age of 10 years,it has to be a good-looking one ,it has to be a portable one ,it has to consume less time than that rangoli which is formed manually.
 
 ##### constraints
 1. max price of 4000 rupees.
