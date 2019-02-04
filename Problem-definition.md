@@ -59,7 +59,7 @@ less time consuming|1|0|1|1|***|3
 
 ## problem definition version 1.1
 
-we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine which has to form a proper rangoli ,it can be used by all age people easily,it has to be portable ,it has to take less time than that rangoli which is formed manually.
+we have to form a rangoli making machine for a  boy who is going to take part in a Rangoli competition to  show his talent of creating Rangoli with a robotic machine to from a proper design ,it can be used easily by everyone above age of 10 years,it has to be a good-looking one ,it has to be a portable one ,it has to consume less time than that rangoli which is formed manually.
 
 ##### constraints
 1. max price of 4000 rupees.
@@ -80,6 +80,6 @@ we have to form a rangoli making machine for a boy who is going to take part in 
 4. If rangoli is completed in one of the containers it must give a beep.
 5. The machine has the capability of drawing accurately on flat land.
 ## problem definition version 1.3
- we have to form a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which forms a proper design, which can be used by people of age above 10 years,it has to be portable , it has to take less time then those then those which are formed manually. Its cost cannot exceed 4000 rupees, its dimensions will be of 30 * 20 *15 cubic-cm. its weight will be of 2 kg approx, It has to form a rangoli design according to the user's desire. And it has to cover an area of 2 x 2 feet-sq. The machine must be controlled from a definite distance by receiving the signal and user can select the pattern which the machine has to draw, the user can move machine according to its will and machine is able to switch between different colours out of the three (or) two which are pre-installed.
+ we have to form a rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating Rangoli with a robotic machine which forms a proper design, which can be used by people of age above 10 years,it has to be portable , it has to take less time then those then those which are formed manually. Its cost cannot exceed 4000 rupees, its dimensions will be of 30 * 20 *15 cubic-cm. its weight will be of 2 kg approx, It has to form a rangoli design according to the user's desire. And it has to cover an area of 2 x 2 feet-sq. The machine must be controlled from a definite distance by receiving the signal,which can sketch on a flat land and user can select the pattern which the machine has to draw, the user can move machine according to its will and machine is able to switch between different colours out of the three (or) two which are pre-installed.
 
 
