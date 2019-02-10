@@ -2,6 +2,12 @@
 (![screenshot 253](https://user-images.githubusercontent.com/46931053/52520688-33f43300-2c92-11e9-951e-68d8b6ba2dc2.png))
 ## Black box
 ## Glass box
+## Main Functions
+ 1. Pattern selection
+ 2. formation of pattern
+ 3. checking the availability of rangoli.
+ 4. Indication of starting and completing of drawing.
+
 ## Morphological chart
 SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -----|--------|------|------|------|------
