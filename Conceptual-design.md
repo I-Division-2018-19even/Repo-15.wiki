@@ -12,14 +12,13 @@ We have to design a Rangoli making machine for a boy who is going to take part i
 ## Morphological chart
 SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -----|--------|------|------|------|------
-1|Energy input|DC supply Battery|power supply adapter|solar panel battery|Ac supply battery
+1|Energy input|DC supply Battery|power supply adapter|solar panel battery|Ac supply 
 2|Storage unit of rangoli|Funnel|Inclined tray|cuboidal|cylinderical
 3|if accepting signal for on/off|Bluetooth|Wi fi|RF Module|Ardunio
-4|Signal send by|Laptop|Mobile|remote|Tablet
+4|Signal send by|Laptop|Mobile|remote|
 5|Indication after completion|LED|sound beep|Display messege|vibration
-6|sensor|IR sensor|Image sensor|Obstacle sensor|blutooth sensor
 6|input|switch|voice|signal sensor|switch
 7|Motor use |Dc motor|servo motor|Ac motor|Stepper motor
 8|Movement of rangoli pen|uniform |step wise|x-y plane|x-y plane
 9|Micro controller|Aurdino|Rapsberry|ARM prossesser|NXP
-10|Programming language|c language|python|Simulink programme|java
+10|Programming language|c language|python|Simulink programme|Arduino
