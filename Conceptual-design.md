@@ -28,10 +28,9 @@ Instruction for the opening and closing of dropper valve|opening/closing of valv
 Instruction for changing colour|colour changes
 ## Glass box
 ## Main Functions
- 1. Pattern selection
- 2. formation of pattern
- 3. checking the availability of rangoli.
- 4. Indication of starting and completing of drawing.
+ 1. Electrical energy supply and on/off of system.
+ 2. storage and and checking of availability
+ 3. Giving instructions.
 
 ## Morphological chart
 SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
