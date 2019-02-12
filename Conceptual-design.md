@@ -28,9 +28,11 @@ Instruction for the opening and closing of dropper valve|opening/closing of valv
 Instruction for changing colour|colour changes
 ## Glass box
 ## Main Functions
- 1. Electrical energy supply and on/off of system.
- 2. storage and and checking of availability
- 3. Giving instructions.
+sl.no|main function|sub functions
+-----|-------------|-------------
+1|Electrical energy supply and on/off of system|electric current starts and stop flowing
+2|storage and and checking of availability|Store and refill rangoli powder when needed
+3|Giving instructions|movement of rangoli dropper and opening and closing of its valve
 
 ## Morphological chart
 SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
