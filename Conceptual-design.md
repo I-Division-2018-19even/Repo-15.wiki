@@ -9,6 +9,17 @@ Rangoli|light and sound energy
 
 ## Black box
 ![screenshot 263](https://user-images.githubusercontent.com/46931053/52653779-b42aca80-2f16-11e9-80dd-34ee81d8319a.png)
+## User interaction-System behavior table
+### 1. Storage
+User|System
+----|------
+fill Rangoli|indicate when container is full
+refill|when container become empty
+### 2. ON/OFF
+User|System
+----|------
+on|electric current flow
+off|Machine stops
 ## Glass box
 ## Main Functions
  1. Pattern selection
