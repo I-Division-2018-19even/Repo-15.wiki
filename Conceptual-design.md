@@ -2,7 +2,6 @@
 We have to design a Rangoli making machine for a boy who is going to take part in Rangoli competition to show his talent of creating a Rangoli with a robotic machine which has to be affordable,which has to consume less time, it has to be portable and user friendly,it has to be aesthetically pleasing.All people above age of 10 must be able to use it with ease.Its cost cannot exceed rupees 4000.Its dimensions are approximately 30 x 20 x 15 cubic cm.Its weight will be approximately of 2kg. And it has to cover an area close to 2 x 2 sq-feet.The machine must be controlled from a defnite distance by receiving signals.The user must be able to select the pattern out of which the are pre-installed.User must be able to select the colours of his choice out of the available 2 or 3 colours and the machine should give an indication when the color in one of the container is over. 
 
 ## Black box
-
 ## Glass box
 ## Main Functions
  1. Pattern selection
