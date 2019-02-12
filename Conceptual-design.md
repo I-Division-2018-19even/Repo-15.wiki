@@ -64,3 +64,4 @@ SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 ![screenshot 290](https://user-images.githubusercontent.com/46931053/52669519-3d082d00-2f3c-11e9-8686-3b06f0ade0d9.png)
 
 ### Design 4
+![screenshot 289](https://user-images.githubusercontent.com/46931053/52669604-79d42400-2f3c-11e9-94d5-9e7548abded2.png)
