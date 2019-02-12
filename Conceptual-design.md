@@ -32,7 +32,8 @@ Instruction for changing colour|colour changes
 ![screenshot 274](https://user-images.githubusercontent.com/46931053/52666090-480a8f80-2f33-11e9-8ee3-1d5afd1aa4d2.png)
 
 ## Glass box
-![screenshot 272](https://user-images.githubusercontent.com/46931053/52665820-953a3180-2f32-11e9-9ace-d5b46b140230.png)
+![screenshot 277](https://user-images.githubusercontent.com/46931053/52667414-c157b180-2f36-11e9-90a9-e0c14230f0c0.png)
+
 
 ## Main Functions
 sl.no|main function|sub functions
