@@ -31,6 +31,8 @@ Instruction for changing colour|colour changes
 ## Function Tree
 ![screenshot 269](https://user-images.githubusercontent.com/46931053/52663245-35d92300-2f2c-11e9-85b1-5fe6974afbdb.png)
 ## Glass box
+![screenshot 272](https://user-images.githubusercontent.com/46931053/52665820-953a3180-2f32-11e9-9ace-d5b46b140230.png)
+
 ## Main Functions
 sl.no|main function|sub functions
 -----|-------------|-------------
