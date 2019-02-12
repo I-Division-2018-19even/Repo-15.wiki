@@ -20,6 +20,12 @@ User|System
 ----|------
 on|electric current flow
 off|Machine stops
+### 3. Instructions
+User|System
+----|------
+Give direction instructions of the movement of rangoli dropper|Move accordingly
+Instruction for the opening and closing of dropper valve|opening/closing of valve accordingly
+Instruction for changing colour|colour changes
 ## Glass box
 ## Main Functions
  1. Pattern selection
