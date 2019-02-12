@@ -57,6 +57,7 @@ SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 10|Programming language|c language|python|Simulink programme|Arduino
 ## Conceptual Design(diagram)
 Design 1
+![screenshot 292](https://user-images.githubusercontent.com/46931053/52669273-a8053400-2f3b-11e9-845c-3244eac00c11.png)
 Design 2
 Design 3
 design 4
