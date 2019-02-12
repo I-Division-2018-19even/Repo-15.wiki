@@ -29,7 +29,7 @@ Give direction instructions of the movement of rangoli dropper|Move accordingly
 Instruction for the opening and closing of dropper valve|opening/closing of valve accordingly
 Instruction for changing colour|colour changes
 ## Function Tree
-![screenshot 274](https://user-images.githubusercontent.com/46931053/52666090-480a8f80-2f33-11e9-8ee3-1d5afd1aa4d2.png)
+![screenshot 275](https://user-images.githubusercontent.com/46931053/52667495-011e9900-2f37-11e9-9c4a-9924988f8f0e.png)
 
 ## Glass box
 ![screenshot 277](https://user-images.githubusercontent.com/46931053/52667414-c157b180-2f36-11e9-90a9-e0c14230f0c0.png)
