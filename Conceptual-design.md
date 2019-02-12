@@ -19,6 +19,6 @@ SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 5|Indication after completion|LED|sound beep|Display messege|vibration
 6|input|switch|voice|signal sensor|switch
 7|Motor use |Dc motor|servo motor|Ac motor|Stepper motor
-8|Movement of rangoli pen|uniform |step wise|x-y plane|x-y plane
+8|Movement of rangoli pen|uniform |step wise|x-y plane|
 9|Micro controller|Aurdino|Rapsberry|ARM prossesser|NXP
 10|Programming language|c language|python|Simulink programme|Arduino
