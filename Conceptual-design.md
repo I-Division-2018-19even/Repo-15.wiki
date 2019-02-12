@@ -55,3 +55,8 @@ SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 8|Movement of rangoli pen|uniform |step wise|x-y plane|
 9|Micro controller|Aurdino|Rapsberry|ARM prossesser|NXP
 10|Programming language|c language|python|Simulink programme|Arduino
+## Conceptual Design(diagram)
+Design 1
+Design 2
+Design 3
+design 4
