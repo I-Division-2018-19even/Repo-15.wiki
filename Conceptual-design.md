@@ -10,7 +10,7 @@ Rangoli|light and sound energy
 ## Black box
 ![screenshot 263](https://user-images.githubusercontent.com/46931053/52653779-b42aca80-2f16-11e9-80dd-34ee81d8319a.png)
 ## User case Diagram
-![screenshot 266](https://user-images.githubusercontent.com/46931053/52660589-fe677800-2f25-11e9-8b7f-7f915c96686f.png)
+![screenshot 280](https://user-images.githubusercontent.com/46931053/52667764-c0734f80-2f37-11e9-8819-15a35845ee0f.png)
 ## User interaction-System behavior table
 ### 1. Storage
 User|System
