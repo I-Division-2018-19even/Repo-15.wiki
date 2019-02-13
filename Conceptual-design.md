@@ -20,8 +20,8 @@ refill|when container become empty
 ### 2. ON/OFF
 User|System
 ----|------
-on|electric current flow
-off|Machine stops
+on|system activated
+off|system closed
 ### 3. Instructions
 User|System
 ----|------
