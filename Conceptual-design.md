@@ -32,7 +32,7 @@ Instruction for changing colour|colour changes
 ![screenshot 275](https://user-images.githubusercontent.com/46931053/52667495-011e9900-2f37-11e9-9c4a-9924988f8f0e.png)
 
 ## Glass box
-![screenshot 277](https://user-images.githubusercontent.com/46931053/52667414-c157b180-2f36-11e9-90a9-e0c14230f0c0.png)
+![screenshot 296](https://user-images.githubusercontent.com/46931053/52687659-f553c680-2f78-11e9-85c3-ac45417536e3.png)
 
 
 ## Main Functions
