@@ -26,3 +26,29 @@ accuracy|9||||
 +score|||||
 -score|||||
 Total|||||
+
+## Justification of Pugh chart
+Design idea no|Objective|score given|justification
+--------------|---------|-----------|-------------
+1|interactive|||
+||Easy to use|||
+||Portability|||
+||cost|||
+||accuracy|||
+2|interactive|||
+||Easy to use|||
+||Portability|||
+||cost|||
+||accuracy|||
+3|interactive|||
+||Easy to use|||
+||Portability|||
+||cost|||
+||accuracy|||
+4|interactive|||
+||Easy to use|||
+||Portability|||
+||cost|||
+||accuracy|||
+# At last we got to know that the design which gets selected is design no 3.
+
