@@ -13,7 +13,7 @@ Interactive|6
 Easy to use|8
 Portability|7
 Accuracy|9
-Aesthetically pleasing|8
+Aesthetically pleasing|5
 
 
 # PUGH chart
@@ -23,10 +23,10 @@ Interactive|6|--|+|DATUM|+
 easy to use|8|0|0|DATUM|0
 Portability|7|+|0|DATUM|++
 accuracy|9|-|+|DATUM|++
-Aesthetically pleasing|10|++|+|DATUM|++
-+score||4|4|DATUM|7
--score||3|0|DATUM|1
-Total||1|4||6
+Aesthetically pleasing|5|++|+|DATUM|++
++score||17|20|DATUM|48
+-score||-21|0|DATUM|0
+Total||-4|20|0|48
 
 ## Justification of Pugh chart
 Design idea no|Objective|score given|justification
