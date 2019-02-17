@@ -21,12 +21,12 @@ Aesthetically pleasing|10
 # PUGH chart
 Objective|weightage|design idea 1|design idea 2|design idea 3|design idea 4
 ---------|---------|-------------|-------------|-------------|-------------
-Interactive|6||||
-easy to use|8||||
-Portability|7||||
-cost|4||||
-accuracy|9||||
-Aesthetically pleasing|10||||
+Interactive|6|||DATUM|
+easy to use|8|||DATUM|
+Portability|7|||DATUM|
+cost|4|||DATUM|
+accuracy|9|||DATUM|
+Aesthetically pleasing|10|||DATUM|
 +score|||||
 -score|||||
 Total|||||
