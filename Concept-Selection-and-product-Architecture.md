@@ -21,15 +21,15 @@ Aesthetically pleasing|10
 # PUGH chart
 Objective|weightage|design idea 1|design idea 2|design idea 3|design idea 4
 ---------|---------|-------------|-------------|-------------|-------------
-Interactive|6|||DATUM|
-easy to use|8|||DATUM|
-Portability|7|||DATUM|
-cost|4|||DATUM|
-accuracy|9|||DATUM|
-Aesthetically pleasing|10|||DATUM|
-+score|||||
--score|||||
-Total|||||
+Interactive|6|--|+|DATUM|+
+easy to use|8|0|0|DATUM|0
+Portability|7|+|0|DATUM|++
+cost|4|+|+|DATUM|-
+accuracy|9|-|+|DATUM|++
+Aesthetically pleasing|10|++|+|DATUM|++
++score||4|4|DATUM|7
+-score||3|0|DATUM|1
+Total||1|4||6
 
 ## Justification of Pugh chart
 Design idea no|Objective|score given|justification
