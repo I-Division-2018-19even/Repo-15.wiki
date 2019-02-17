@@ -1,19 +1,22 @@
 ## Prioritised objectives 
 sl.no|objectives
 -----|----------
-1|interactive
+1|Interactive
 2|Easy to use
 3|Portability
-4|cost
-5|accuracy
+4|Cost
+5|Accuracy
+6|Aesthetically pleasing
 ## Weightage of stated Objectives
 Objective|Weightage
 ---------|---------
 Interactive|6
-easy to use|8
+Easy to use|8
 Portability|7
-cost|4
-accuracy|9
+Cost|4
+Accuracy|9
+Aesthetically pleasing|10
+
 
 # PUGH chart
 Objective|weightage|design idea 1|design idea 2|design idea 3|design idea 4
@@ -23,6 +26,7 @@ easy to use|8||||
 Portability|7||||
 cost|4||||
 accuracy|9||||
+Aesthetically pleasing|10||||
 +score|||||
 -score|||||
 Total|||||
