@@ -15,7 +15,7 @@ Easy to use|8
 Portability|7
 Cost|4
 Accuracy|9
-Aesthetically pleasing|10
+Aesthetically pleasing|8
 
 
 # PUGH chart
@@ -54,5 +54,5 @@ Design idea no|Objective|score given|justification
 ||Portability|||
 ||cost|||
 ||accuracy|||
-# At last we got to know that the design which gets selected is design no 3.
+# At last we got to know that the design which gets selected is design no 4.
 
