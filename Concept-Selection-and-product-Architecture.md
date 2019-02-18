@@ -41,15 +41,15 @@ Design idea no|Objective|score given|justification
 ||Portability|0||
 ||accuracy|+||
 ||Aesthetically pleasing|+||
-3|interactive+||
-||Easy to use|||
-||Portability|||
-||accuracy|||
-||Aesthetically pleasing|||
-4|interactive|||
-||Easy to use|||
-||Portability|||
-||accuracy|||
-||Aesthetically pleasing|||
+3|interactive|DATUM||
+||Easy to use|DATUM||
+||Portability|DATUM||
+||accuracy|DATUM||
+||Aesthetically pleasing|DATUM||
+4|interactive|+||
+||Easy to use|0||
+||Portability|++||
+||accuracy|++||
+||Aesthetically pleasing|++||
 # At last we got to know that the design which gets selected is design no 4.
 
