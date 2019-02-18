@@ -66,10 +66,9 @@ Design idea no|Objective|score given|justification
 ## List of sub-systems
 sl.no|sub-system
 -----|----------
-1.|Energy unit
-2.|storage unit
-3.|Pattern formation unit
-4.|Input unit
+1.|Moving unit
+2.|sensing unit
+3.|Drawing unit
 # Functional tree Vs Component hierarchy
 sl.no|Functions|components
 -----|---------|----------
