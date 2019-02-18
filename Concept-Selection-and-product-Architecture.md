@@ -84,24 +84,28 @@ sl.no|Functions|components
 # System interaction details table
 ## Sub system 1
 Type of interaction|sub system 2|Sub system 3|System 4
+-------------------|------------|------------|--------
 Energy interaction|||
 Data interaction|||
 Material interaction|||
 Spatial interaction|||
 ## sub system 2
 Type of interaction|sub system 2|Sub system 3|System 4
+-------------------|------------|------------|--------
 Energy interaction|||
 Data interaction|||
 Material interaction|||
 Spatial interaction|||
 ## sub system 3
 Type of interaction|sub system 2|Sub system 3|System 4
+-------------------|------------|------------|--------
 Energy interaction|||
 Data interaction|||
 Material interaction|||
 Spatial interaction|||
 ## sub system 4
 Type of interaction|sub system 2|Sub system 3|System 4
+-------------------|------------|------------|--------
 Energy interaction|||
 Data interaction|||
 Material interaction|||
