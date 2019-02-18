@@ -35,7 +35,7 @@ Design idea no|Objective|score given|justification
 ||interactive|--|This can draw only one Pattern present on the plate
 ||Easy to use|0|this does not allow the user to sketch dimensions of his choice as the user wants
 ||Portability|+|weight of the system is less and can be carried easily easily from one place to other
-||accuracy|-|
+||accuracy|-|IT cannot draw any random pattern
 ||Aesthetically pleasing|++|Its conical finish makes it aesthetically pleasing
 2|||
 ||interactive|+|It is semi automated machine which can draw curves and straight lines
