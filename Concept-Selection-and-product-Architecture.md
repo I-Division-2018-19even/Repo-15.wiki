@@ -50,10 +50,10 @@ Design idea no|Objective|score given|justification
 ||accuracy|**|DATUM|
 ||Aesthetically pleasing|**|DATUM|
 4|||
-||interactive|+||due to its wheel motions it can draw straight lines and due to pulley system it can draw curves
-||Easy to use|0||it has proper separated motors of straight lines and curves which give the user some better control on machine
-||Portability|++||the systerm has wheels can be transported easily from one place to other
-||accuracy|++||its integrated system of different parts gave machine an extraordinary accuracy
-||Aesthetically pleasing|++||its beautiful combination of ropes, pulley and spring makes it aesthetically pleasing
+||interactive|+|due to its wheel motions it can draw straight lines and due to pulley system it can draw curves
+||Easy to use|0|it has proper separated motors of straight lines and curves which give the user some better control on machine
+||Portability|++|the systerm has wheels can be transported easily from one place to other
+||accuracy|++|its integrated system of different parts gave machine an extraordinary accuracy
+||Aesthetically pleasing|++|its beautiful combination of ropes, pulley and spring makes it aesthetically pleasing
 # At last we got to know that the design which gets selected is design no 4.
 
