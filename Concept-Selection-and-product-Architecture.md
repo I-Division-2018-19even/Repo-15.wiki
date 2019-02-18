@@ -56,6 +56,8 @@ Design idea no|Objective|score given|justification
 ||accuracy|++|its integrated system of different parts gave machine an extraordinary accuracy
 ||Aesthetically pleasing|++|its beautiful combination of ropes, pulley and spring makes it aesthetically pleasing
 # At last we got to know that the design which gets selected is design no 4.
+![image](https://user-images.githubusercontent.com/46931053/52933380-2a955580-3379-11e9-9c94-7da1aa162442.png)
+
 ## sub functions
 ![screenshot 315](https://user-images.githubusercontent.com/46931053/52932039-93c69a00-3374-11e9-9065-0e8754d7eae5.png)
 ![screenshot 317](https://user-images.githubusercontent.com/46931053/52932198-0172c600-3375-11e9-8e19-02a3e7320e5d.png)
