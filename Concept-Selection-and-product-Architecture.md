@@ -89,6 +89,7 @@ Energy interaction|0|0|0
 Data interaction|0|1|1
 Material interaction|1|0|0
 Spatial interaction|1|0|0
+
 Justification:energy has no intraction with storage and but it has intraction with input and data reciving 
 ## sub system 2
 Type of interaction|sub system 1|Sub system 3|System 4
@@ -97,6 +98,7 @@ Energy interaction|0|0|0
 Data interaction|0|1|1
 Material interaction|0|0|0
 Spatial interaction|0|0|0
+
 Justification:sorage has no intraction with energy but has intract with input and data
 ## sub system 3
 Type of interaction|sub system 1|Sub system 2|System 4
@@ -105,6 +107,7 @@ Energy interaction|1|0|0
 Data interaction|0|0|1
 Material interaction|0|1|0
 Spatial interaction|0|1|0
+
 Justification:it has intraction with storage and electrical input
 ## sub system 4
 Type of interaction|sub system 2|Sub system 3|System 1
