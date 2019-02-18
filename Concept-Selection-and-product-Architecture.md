@@ -32,28 +32,28 @@ Total||-4|20|0|48
 Design idea no|Objective|score given|justification
 --------------|---------|-----------|-------------
 1|||
-||interactive|--||
-||Easy to use|0||
-||Portability|+||
-||accuracy|-||
-||Aesthetically pleasing|++||
+||interactive|--|This can draw only one Pattern present on the plate
+||Easy to use|0|this does not allow the user to sketch dimensions of his choice as the user wants
+||Portability|+|weight of the system is less and can be carried easily easily from one place to other
+||accuracy|-|
+||Aesthetically pleasing|++|Its conical finish makes it aesthetically pleasing
 2|||
-||interactive|+||
-||Easy to use|0||
-||Portability|0||
-||accuracy|+||
-||Aesthetically pleasing|+||
+||interactive|+|It is semi automated machine which can draw curves and straight lines
+||Easy to use|0|just like design 3(datum) the dimensions of the curve are with in a certain limit
+||Portability|0|the system is very bulky due to its structure
+||accuracy|+|the container on the system has two degree of freedom and can draw any pattern on the floor
+||Aesthetically pleasing|+|the machine has design like a modern auto mobile
 3|||
-||interactive|-|DATUM|
-||Easy to use|-|DATUM|
-||Portability|-|DATUM|
-||accuracy|-|DATUM|
-||Aesthetically pleasing|-|DATUM|
+||interactive|**|DATUM|
+||Easy to use|**|DATUM|
+||Portability|**|DATUM|
+||accuracy|**|DATUM|
+||Aesthetically pleasing|**|DATUM|
 4|||
-||interactive|+||
-||Easy to use|0||
-||Portability|++||
-||accuracy|++||
-||Aesthetically pleasing|++||
+||interactive|+||due to its wheel motions it can draw straight lines and due to pulley system it can draw curves
+||Easy to use|0||it has proper separated motors of straight lines and curves which give the user some better control on machine
+||Portability|++||the systerm has wheels can be transported easily from one place to other
+||accuracy|++||its integrated system of different parts gave machine an extraordinary accuracy
+||Aesthetically pleasing|++||its beautiful combination of ropes, pulley and spring makes it aesthetically pleasing
 # At last we got to know that the design which gets selected is design no 4.
 
