@@ -31,22 +31,26 @@ Total||-4|20|0|48
 ## Justification of Pugh chart
 Design idea no|Objective|score given|justification
 --------------|---------|-----------|-------------
-1|interactive|--||
+1|||
+||interactive|--||
 ||Easy to use|0||
 ||Portability|+||
 ||accuracy|-||
 ||Aesthetically pleasing|++||
-2|interactive|+||
+2|||
+||interactive|+||
 ||Easy to use|0||
 ||Portability|0||
 ||accuracy|+||
 ||Aesthetically pleasing|+||
-3|interactive|DATUM||
-||Easy to use|DATUM||
-||Portability|DATUM||
-||accuracy|DATUM||
-||Aesthetically pleasing|DATUM||
-4|interactive|+||
+3|||
+||interactive|-|DATUM|
+||Easy to use|-|DATUM|
+||Portability|-|DATUM|
+||accuracy|-|DATUM|
+||Aesthetically pleasing|-|DATUM|
+4|||
+||interactive|+||
 ||Easy to use|0||
 ||Portability|++||
 ||accuracy|++||
