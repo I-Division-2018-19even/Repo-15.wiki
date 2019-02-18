@@ -85,27 +85,27 @@ sl.no|Functions|components
 Type of interaction|sub system 2|Sub system 3
 -------------------|------------|------------
 Energy interaction|0|0
-Data interaction|0|1
-Material interaction|1|0
-Spatial interaction|1|0
+Data interaction|1|0
+Material interaction|1|1
+Spatial interaction|0|1
 
-Justification:energy has no intraction with storage and but it has intraction with input and data reciving 
+Justification:energy Here in this case there are two different types of movement working simultaneously,one is circular motion and the linear motion.circular motion through pulley and spring, linear motion through wheel movement.Also there is no energy transmitted between the subsystems.And interaction between moving,drawing with the sensing unit.
 ## sub system 2
 Type of interaction|sub system 1|Sub system 3
 -------------------|------------|------------
 Energy interaction|0|0
-Data interaction|0|1
+Data interaction|1|1
 Material interaction|1|0
-Spatial interaction|1|1
+Spatial interaction|0|0
 
-Justification:sorage has no intraction with energy but has intract with input and data
+Justification:It is clear that there and interaction with the sensing unit with the other two sub-systems,but this interaction is only through sending and receiving signals,but not physical. 
 ## sub system 3
 Type of interaction|sub system 1|Sub system 2
 -------------------|------------|------------
 Energy interaction|0|0
-Data interaction|1|1
-Material interaction|0|0
-Spatial interaction|0|1
+Data interaction|0|1
+Material interaction|1|0
+Spatial interaction|1|0
 
-Justification:it has intraction with storage and electrical input
+Justification:There is no transmitted energy from either of the subsystems to drawing unit ,the input is given by the user in the form of switch and hence there is a non-physical contact is made between (circular and linear motion) using bluetooth.
 
