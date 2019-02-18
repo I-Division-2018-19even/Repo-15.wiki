@@ -41,8 +41,8 @@ Design idea no|Objective|score given|justification
 ||interactive|+|It is semi automated machine which can draw curves and straight lines
 ||Easy to use|0|just like design 3(datum) the dimensions of the curve are with in a certain limit
 ||Portability|0|the system is very bulky due to its structure
-||accuracy|+|the container on the system has two degree of freedom and can draw any pattern on the floor
-||Aesthetically pleasing|+|the machine has design like a modern auto mobile
+||accuracy|+|the container on the system has two degree of freedom and can draw any pattern on floor with limitations
+||Aesthetically pleasing|+|the machine has design like a modern automobile
 3|||
 ||interactive|**|DATUM|
 ||Easy to use|**|DATUM|
