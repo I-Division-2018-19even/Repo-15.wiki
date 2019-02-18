@@ -64,4 +64,7 @@ Design idea no|Objective|score given|justification
 ## List of sub-systems
 sl.no|sub-system
 -----|----------
-1.|
+1.|Energy unit
+2.|storage unit
+3.|Pattern formation unit
+4
