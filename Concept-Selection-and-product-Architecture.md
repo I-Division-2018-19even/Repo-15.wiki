@@ -88,27 +88,27 @@ Type of interaction|sub system 2|Sub system 3|System 4
 Energy interaction|0|0|0
 Data interaction|0|1|1
 Material interaction|1|0|0
-Spatial interaction|||
+Spatial interaction|1|0|0
 ## sub system 2
 Type of interaction|sub system 1|Sub system 3|System 4
 -------------------|------------|------------|--------
 Energy interaction|0|0|0
 Data interaction|0|1|1
 Material interaction|0|0|0
-Spatial interaction|||
+Spatial interaction|0|0|0
 ## sub system 3
 Type of interaction|sub system 1|Sub system 2|System 4
 -------------------|------------|------------|--------
 Energy interaction|1|0|0
 Data interaction|0|0|1
 Material interaction|0|1|0
-Spatial interaction|||
+Spatial interaction|0|1|0
 ## sub system 4
 Type of interaction|sub system 2|Sub system 3|System 1
 -------------------|------------|------------|--------
 Energy interaction|0|0|1
 Data interaction|0|1|0
 Material interaction|1|0|0
-Spatial interaction|||
+Spatial interaction|1|0|0
 
 
