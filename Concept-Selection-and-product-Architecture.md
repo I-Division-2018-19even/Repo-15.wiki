@@ -76,4 +76,9 @@ sl.no|Functions|components
 1.|Energy input|Dc battery supply
 2.|Movement of container|rope,Pulley and spring machanism
 3.|Storage unit |funnel
-4.|
+4.|accept signal for on and off|Bluetooth
+5.|indication |LED
+6.|signal send by|Mobile
+7.|Change colour|servo motor
+8.|Micro controller|Audino mega 2560
+
