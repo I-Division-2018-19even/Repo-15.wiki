@@ -66,9 +66,9 @@ Design idea no|Objective|score given|justification
 ## List of sub-systems
 sl.no|sub-system
 -----|----------
-1.|Moving unit
+1.|Moving unit(involves linear and circular motion)
 2.|sensing unit
-3.|Drawing unit
+3.|Drawing unit(storage,changing colour)
 # Functional tree Vs Component hierarchy
 sl.no|Functions|components
 -----|---------|----------
