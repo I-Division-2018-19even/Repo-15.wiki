@@ -58,3 +58,4 @@ Design idea no|Objective|score given|justification
 # At last we got to know that the design which gets selected is design no 4.
 ## sub functions
 ![screenshot 315](https://user-images.githubusercontent.com/46931053/52932039-93c69a00-3374-11e9-9065-0e8754d7eae5.png)
+![screenshot 317](https://user-images.githubusercontent.com/46931053/52932198-0172c600-3375-11e9-8e19-02a3e7320e5d.png)
