@@ -68,3 +68,10 @@ sl.no|sub-system
 2.|storage unit
 3.|Pattern formation unit
 4.|Input unit
+# Functional tree Vs Component hierarchy
+sl.no|Functions|components
+-----|---------|----------
+1.|Energy input|Dc battery supply
+2.|Movement of container|rope,Pulley and spring machanism
+3.|Storage unit |funnel
+4.|
