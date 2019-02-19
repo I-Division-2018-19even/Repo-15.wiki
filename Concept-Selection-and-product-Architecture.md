@@ -64,7 +64,7 @@ Design idea no|Objective|score given|justification
 ![screenshot 321](https://user-images.githubusercontent.com/46931053/53036397-aa1c4500-349d-11e9-94ba-4a213868c172.png)
 
 ## Clustering of sub-function
-![screenshot 319](https://user-images.githubusercontent.com/46931053/52932454-c2914000-3375-11e9-8ba3-4609c3664a6a.png)
+![screenshot 325](https://user-images.githubusercontent.com/46931053/53039482-4eee5080-34a5-11e9-9222-3698c5c4ea20.png)
 ## List of sub-systems
 sl.no|sub-system
 -----|----------
