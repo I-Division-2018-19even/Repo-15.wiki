@@ -59,9 +59,10 @@ Design idea no|Objective|score given|justification
 ![abc](https://user-images.githubusercontent.com/46913970/52945508-e1a0c980-3397-11e9-95d6-056bbc7f4148.jpeg)
 
 ## sub functions
-![screenshot 323](https://user-images.githubusercontent.com/46931053/53036781-7f7ebc00-349e-11e9-9d7c-6d631511dea9.png)
+![screenshot 328](https://user-images.githubusercontent.com/46931053/53066422-ce0b7500-34f5-11e9-8d6c-12f04fe561ee.png)
 
-![screenshot 321](https://user-images.githubusercontent.com/46931053/53036397-aa1c4500-349d-11e9-94ba-4a213868c172.png)
+
+![screenshot 330](https://user-images.githubusercontent.com/46931053/53066516-3c503780-34f6-11e9-9fde-940fee1e0d8b.png)
 
 ## Clustering of sub-function
 ![screenshot 6](https://user-images.githubusercontent.com/46913970/53063692-fe99e180-34ea-11e9-8df7-c4b8ef4a85bc.png)
