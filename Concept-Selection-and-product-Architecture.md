@@ -66,11 +66,11 @@ Design idea no|Objective|score given|justification
 ## Clustering of sub-function
 ![screenshot 6](https://user-images.githubusercontent.com/46913970/53063692-fe99e180-34ea-11e9-8df7-c4b8ef4a85bc.png)
 ## List of sub-systems
-sl.no|sub-system
------|----------
-1.|Moving unit(involves linear and circular motion)
-2.|sensing unit
-3.|Drawing unit(storage,changing colour)
+sl.no|sub-system|name
+-----|----------|----
+1.|Moving unit(involves linear and circular motion)| Basavaraj Managur
+2.|control unit| A Sri Akhil
+3.|Drawing unit(storage,changing colour)| Ashutosh kumar bajaj and Aravind 
 # Functional tree Vs Component hierarchy
 sl.no|Functions|components
 -----|---------|----------
