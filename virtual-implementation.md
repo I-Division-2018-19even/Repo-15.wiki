@@ -11,6 +11,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 8.|servo motor|-|it is use to open and close the valve of funnels|2|-
 9.|Adaptor |-|for power supply|2|-
 10.|screw|-|for diff differen joins|20|-
+11.|jumper wires(M\F}|-|-|-|-
 ## Moving systerm
 ![moving sys](https://user-images.githubusercontent.com/46931053/54083061-dc0a2400-4344-11e9-96b5-aa2876066b77.jpeg)
 ## Control Sys
