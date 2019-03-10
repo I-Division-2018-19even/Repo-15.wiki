@@ -20,3 +20,4 @@ Serial no|part name|its description|quantity required
 ![circuit all](https://user-images.githubusercontent.com/46931053/54083108-8e41eb80-4345-11e9-8ce7-bf6ccbc4c187.PNG)
 ![1](https://user-images.githubusercontent.com/46931053/54083247-28566380-4347-11e9-9d3c-499e25c54da3.jpeg)
 ![2](https://user-images.githubusercontent.com/46931053/54083309-b894a880-4347-11e9-9a2f-8e0a66a54ff5.jpeg)
+![3](https://user-images.githubusercontent.com/46931053/54083333-f5f93600-4347-11e9-9bf2-f2d8179abbd3.jpeg)
