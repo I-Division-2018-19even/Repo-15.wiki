@@ -10,3 +10,11 @@ Serial no|part name|its description|quantity required
 7.|motor fixing strip|aluminium|1
 8.|Adapter||2
 9.|battery||1
+## Moving systerm
+![moving sys](https://user-images.githubusercontent.com/46931053/54083061-dc0a2400-4344-11e9-96b5-aa2876066b77.jpeg)
+## Control Sys
+![control sys](https://user-images.githubusercontent.com/46931053/54083071-0360f100-4345-11e9-8c25-bdaffa9b9219.jpeg)
+## Drawing part
+![moving part](https://user-images.githubusercontent.com/46931053/54083085-373c1680-4345-11e9-8560-b1a1e8957b16.jpeg)
+## overall circuit
+![circuit all](https://user-images.githubusercontent.com/46931053/54083108-8e41eb80-4345-11e9-8ce7-bf6ccbc4c187.PNG)
