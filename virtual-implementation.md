@@ -1,8 +1,12 @@
 ## BILL OF MATERIAL(BOM):
-Serial no|part name|its description|quantity required
----------|---------|---------------|-----------------
-1.|container|plastic funnel|2
-2.|linkage|steel|1
+Serial no|part name|Material with which part is made of|Description about the part|Quantity required|Fabrication process if needed
+---------|---------|-----------------------------------|--------------------------|-----------------|------------------------------
+1.|Base and Housing sheets|aluminium|They are the square sheets which will form the body of systerm its side is of xyz dimensions|4|-
+2.|wheels|-|They will help the whole body is to move ,their radius=xys length |4|-
+3.|Dc motor|-|They will help the wheels to rotate forward and backward ,their RPM may be 30|2|-
+4.|Dc motor|-|it will help to rotate upper portion of structure to form circular design,it may be of 60 rpm|1|-
+5.|
+2.||steel|1
 3.|DC motor|rpm 30,12v|3
 4.|servo motor|open and close(a} speed = 0.12 sec/60 degrees (4.8 V)0.10 sec/60 degrees (6.0 V); b} torque=1.5 kgf-cm(4.8 V)2.0 kgf-cm(6.0 V))|2
 5.|micro controlor|a} micro controller- ATmega2560 b} operating voltage= 5V c} input voltage=5-12V d} digital I/O pins=54 e} analog input pins=16 |1
