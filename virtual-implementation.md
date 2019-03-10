@@ -5,15 +5,12 @@ Serial no|part name|Material with which part is made of|Description about the pa
 2.|wheels|-|They will help the whole body is to move ,their radius=xys length |4|-
 3.|Dc motor|-|They will help the wheels to rotate forward and backward ,their RPM may be 30|2|-
 4.|Dc motor|-|it will help to rotate upper portion of structure to form circular design,it may be of 60 rpm|1|-
-5.|
-2.||steel|1
-3.|DC motor|rpm 30,12v|3
-4.|servo motor|open and close(a} speed = 0.12 sec/60 degrees (4.8 V)0.10 sec/60 degrees (6.0 V); b} torque=1.5 kgf-cm(4.8 V)2.0 kgf-cm(6.0 V))|2
-5.|micro controlor|a} micro controller- ATmega2560 b} operating voltage= 5V c} input voltage=5-12V d} digital I/O pins=54 e} analog input pins=16 |1
-6.|wheels||4
-7.|motor fixing strip|aluminium|1
-8.|Adapter||2
-9.|battery||1
+5.|Linkage|steal|It will link the Dc motor to funnels so that by motor funnels can also rotate its size is of xyz dimension|1|-
+6.|Funnel|Plastic|it will store rangoli and it will drop rangoli as per the need its dimensions are xyz|2|-
+7.|micro controlor|-|it is audino mega2560|1|-
+8.|servo motor|-|it is use to open and close the valve of funnels|2|-
+9.|Adaptor |-|for power supply|2|-
+10.|screw|-|for diff differen joins|20|-
 ## Moving systerm
 ![moving sys](https://user-images.githubusercontent.com/46931053/54083061-dc0a2400-4344-11e9-96b5-aa2876066b77.jpeg)
 ## Control Sys
