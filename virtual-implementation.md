@@ -18,3 +18,4 @@ Serial no|part name|its description|quantity required
 ![moving part](https://user-images.githubusercontent.com/46931053/54083085-373c1680-4345-11e9-8560-b1a1e8957b16.jpeg)
 ## overall circuit
 ![circuit all](https://user-images.githubusercontent.com/46931053/54083108-8e41eb80-4345-11e9-8ce7-bf6ccbc4c187.PNG)
+![1](https://user-images.githubusercontent.com/46931053/54083247-28566380-4347-11e9-9d3c-499e25c54da3.jpeg)
