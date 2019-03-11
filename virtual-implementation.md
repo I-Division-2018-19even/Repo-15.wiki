@@ -29,7 +29,8 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## 3D model of control sys
 ![WhatsApp Image 2019-03-11 at 07 50 16 (2)](https://user-images.githubusercontent.com/46931053/54106597-afb1de80-43fc-11e9-9e60-995fa3857607.jpeg)
 ## Drawing part
-![moving part](https://user-images.githubusercontent.com/46931053/54083085-373c1680-4345-11e9-8560-b1a1e8957b16.jpeg)
+![Screenshot (49)](https://user-images.githubusercontent.com/46929561/54113878-3a9bd480-440f-11e9-9b19-4c36fc7b2548.png)
+
 ## Flow char of drawing sys
 ![Screenshot (372)](https://user-images.githubusercontent.com/46931053/54105080-fbae5480-43f7-11e9-94a7-972836e9ff7d.png)
 ## 3D model of drawing sys
