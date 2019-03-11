@@ -15,12 +15,22 @@ Serial no|part name|Material with which part is made of|Description about the pa
 12.|nuts|-|-|-|-
 ## Moving systerm
 ![moving sys](https://user-images.githubusercontent.com/46931053/54083061-dc0a2400-4344-11e9-96b5-aa2876066b77.jpeg)
+## flow chart of Moving sys
+![Screenshot (377)](https://user-images.githubusercontent.com/46931053/54105618-98252680-43f9-11e9-8b65-eb98ee896cb4.png)
+
 ## Control Sys
 ![control sys](https://user-images.githubusercontent.com/46931053/54083071-0360f100-4345-11e9-8c25-bdaffa9b9219.jpeg)
+## Flow chart of control sys
+![Screenshot (375)](https://user-images.githubusercontent.com/46931053/54105385-e71e8c00-43f8-11e9-8ec7-a38bf43bbd45.png)
 ## Drawing part
 ![moving part](https://user-images.githubusercontent.com/46931053/54083085-373c1680-4345-11e9-8560-b1a1e8957b16.jpeg)
+## Flow char of drawing sys
+![Screenshot (372)](https://user-images.githubusercontent.com/46931053/54105080-fbae5480-43f7-11e9-94a7-972836e9ff7d.png)
 ## overall circuit
 ![circuit all](https://user-images.githubusercontent.com/46931053/54083108-8e41eb80-4345-11e9-8ce7-bf6ccbc4c187.PNG)
+## over all flow chart of the sys
+![Screenshot (380)](https://user-images.githubusercontent.com/46931053/54105921-8db75c80-43fa-11e9-9333-f7602f8afc01.png)
+
 ![1](https://user-images.githubusercontent.com/46931053/54083247-28566380-4347-11e9-9d3c-499e25c54da3.jpeg)
 ![2](https://user-images.githubusercontent.com/46931053/54083309-b894a880-4347-11e9-9a2f-8e0a66a54ff5.jpeg)
 ![3](https://user-images.githubusercontent.com/46931053/54083333-f5f93600-4347-11e9-9bf2-f2d8179abbd3.jpeg)
