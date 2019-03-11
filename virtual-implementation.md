@@ -34,7 +34,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## 3D model of drawing sys
 ![WhatsApp Image 2019-03-11 at 07 58 10 (2)](https://user-images.githubusercontent.com/46931053/54106639-cd7f4380-43fc-11e9-8554-96828ab77c2f.jpeg)
 ## overall circuit
-![circuit all](https://user-images.githubusercontent.com/46931053/54083108-8e41eb80-4345-11e9-8ce7-bf6ccbc4c187.PNG)
+![Screenshot (47)](https://user-images.githubusercontent.com/46929561/54112997-530aef80-440d-11e9-95d1-2fbcdc1ee928.png)
 ## over all flow chart of the sys
 ![Screenshot (380)](https://user-images.githubusercontent.com/46931053/54105921-8db75c80-43fa-11e9-9333-f7602f8afc01.png)
 ## 3D model of full sys
