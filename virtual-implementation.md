@@ -14,7 +14,8 @@ Serial no|part name|Material with which part is made of|Description about the pa
 11.|jumper wires(M\F}|-|-|-|-
 12.|nuts|-|-|-|-
 ## Moving systerm
-![moving sys](https://user-images.githubusercontent.com/46931053/54083061-dc0a2400-4344-11e9-96b5-aa2876066b77.jpeg)
+![Screenshot (48)](https://user-images.githubusercontent.com/46929561/54113727-ed1f6780-440e-11e9-9ebd-0066c865722b.png)
+
 ## flow chart of Moving sys
 ![Screenshot (377)](https://user-images.githubusercontent.com/46931053/54105618-98252680-43f9-11e9-8b65-eb98ee896cb4.png)
 ## 3D model of Moving sys
