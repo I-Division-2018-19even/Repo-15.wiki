@@ -21,7 +21,9 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## flow chart of Moving sys
 ![Screenshot (389)](https://user-images.githubusercontent.com/46931053/54473630-5385fa80-4800-11e9-9d94-519b8a189f42.png)
 ## 3D model of Moving sys
-![WhatsApp Image 2019-03-11 at 07 50 55 (2)](https://user-images.githubusercontent.com/46931053/54106529-85f8b780-43fc-11e9-8b28-b4ea8982f581.jpeg)
+![part1_model](https://user-images.githubusercontent.com/46931053/54473978-1cfeae80-4805-11e9-824f-977bde650440.PNG)
+![part3_model](https://user-images.githubusercontent.com/46931053/54473982-2556e980-4805-11e9-8ac9-5e20b7fb8484.PNG)
+
 
 ## Control Sys
 ![control sys](https://user-images.githubusercontent.com/46931053/54083071-0360f100-4345-11e9-8c25-bdaffa9b9219.jpeg)
