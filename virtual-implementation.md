@@ -1,11 +1,11 @@
 ## BILL OF MATERIAL(BOM):
 Serial no|part name|Material with which part is made of|Description about the part|Quantity required|Fabrication process if needed
 ---------|---------|-----------------------------------|--------------------------|-----------------|------------------------------
-1.|Base and Housing sheets|aluminium|They are the square sheets which will form the body of systerm its side is of xyz dimensions|4|-
-2.|wheels|-|They will help the whole body is to move ,their radius=xys length |4|-
+1.|Base|arclic sheet|They are the rectangular sheet its side is of xy dimensions|1|-
+2.|wheels||They will help the whole body for movement |4|-
 3.|Dc motor|-|They will help the wheels to rotate forward and backward ,their RPM may be 30|2|-
-4.|Dc motor|-|it will help to rotate upper portion of structure to form circular design,it may be of 60 rpm|1|-
-5.|Linkage|steal|It will link the Dc motor to funnels so that by motor funnels can also rotate its size is of xyz dimension|1|-
+4.|Dc motor|-|it will help in rotating 2 pullys in both clockwise and anticlock wise direction its is of 60 rpm|2|-
+5.|conver belt|cotton|it will help in moving funnel in 180 degree|1|
 6.|Funnel|Plastic|it will store rangoli and it will drop rangoli as per the need its dimensions are xyz|2|-
 7.|micro controlor|-|it is audino mega2560|1|-
 8.|servo motor|-|it is use to open and close the valve of funnels|2|-
@@ -13,11 +13,13 @@ Serial no|part name|Material with which part is made of|Description about the pa
 10.|screw|-|for diff differen joins|20|-
 11.|jumper wires(M\F}|-|-|-|-
 12.|nuts|-|-|-|-
-## Moving systerm
+13.|bread board||it is use to form connections more easy|1|-
+14.|pulley||it will help to rotate convearbelt|2|-
+# Moving systerm
 ![Screenshot (48)](https://user-images.githubusercontent.com/46929561/54113727-ed1f6780-440e-11e9-9ebd-0066c865722b.png)
 
 ## flow chart of Moving sys
-![Screenshot (377)](https://user-images.githubusercontent.com/46931053/54105618-98252680-43f9-11e9-8b65-eb98ee896cb4.png)
+![Screenshot (389)](https://user-images.githubusercontent.com/46931053/54473630-5385fa80-4800-11e9-9d94-519b8a189f42.png)
 ## 3D model of Moving sys
 ![WhatsApp Image 2019-03-11 at 07 50 55 (2)](https://user-images.githubusercontent.com/46931053/54106529-85f8b780-43fc-11e9-8b28-b4ea8982f581.jpeg)
 
@@ -32,7 +34,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ![Screenshot (49)](https://user-images.githubusercontent.com/46929561/54113878-3a9bd480-440f-11e9-9b19-4c36fc7b2548.png)
 
 ## Flow char of drawing sys
-![Screenshot (372)](https://user-images.githubusercontent.com/46931053/54105080-fbae5480-43f7-11e9-94a7-972836e9ff7d.png)
+![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
 ![WhatsApp Image 2019-03-11 at 07 58 10 (2)](https://user-images.githubusercontent.com/46931053/54106639-cd7f4380-43fc-11e9-8554-96828ab77c2f.jpeg)
 ## overall circuit
