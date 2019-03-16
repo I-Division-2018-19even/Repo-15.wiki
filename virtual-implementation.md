@@ -42,7 +42,8 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## over all flow chart of the sys
 ![Screenshot (380)](https://user-images.githubusercontent.com/46931053/54105921-8db75c80-43fa-11e9-9333-f7602f8afc01.png)
 ## 3D model of full sys
-![WhatsApp Image 2019-03-11 at 07 50 55(2)](https://user-images.githubusercontent.com/46931053/54106663-e1c34080-43fc-11e9-9baf-84a4971712c1.jpeg)
+
+![3d1_model](https://user-images.githubusercontent.com/46931053/54473923-71edf500-4804-11e9-86a9-53388c758d1d.PNG)
 
 
 
