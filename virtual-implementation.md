@@ -38,7 +38,8 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## Flow char of drawing sys
 ![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
-![WhatsApp Image 2019-03-11 at 07 58 10 (2)](https://user-images.githubusercontent.com/46931053/54106639-cd7f4380-43fc-11e9-8554-96828ab77c2f.jpeg)
+![part4_model(1)](https://user-images.githubusercontent.com/46931053/54474005-5800e200-4805-11e9-8c26-7140d9c21d1c.PNG)
+![part2_model](https://user-images.githubusercontent.com/46931053/54474015-7cf55500-4805-11e9-84d8-545e8e6df90a.PNG)
 ## overall circuit
 ![Screenshot (47)](https://user-images.githubusercontent.com/46929561/54112997-530aef80-440d-11e9-95d1-2fbcdc1ee928.png)
 ## over all flow chart of the sys
