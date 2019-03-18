@@ -40,7 +40,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ![part4_model(1)](https://user-images.githubusercontent.com/46931053/54474005-5800e200-4805-11e9-8c26-7140d9c21d1c.PNG)
 ![part2_model](https://user-images.githubusercontent.com/46931053/54474015-7cf55500-4805-11e9-84d8-545e8e6df90a.PNG)
 ## overall circuit
-![Screenshot (47)](https://user-images.githubusercontent.com/46929561/54112997-530aef80-440d-11e9-95d1-2fbcdc1ee928.png)
+![dcfull_circuit](https://user-images.githubusercontent.com/46931053/54509312-299f1600-496f-11e9-959d-da56c4f2bf3f.PNG)
 ## over all flow chart of the sys
 ![Screenshot (380)](https://user-images.githubusercontent.com/46931053/54105921-8db75c80-43fa-11e9-9333-f7602f8afc01.png)
 ## 3D model of full sys
