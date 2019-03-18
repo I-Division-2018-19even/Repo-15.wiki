@@ -61,7 +61,7 @@ SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 ### Design 2
 ![whatsapp image 2019-02-18 at 15 06 24 1](https://user-images.githubusercontent.com/46913970/52942071-40fadb80-3390-11e9-9557-778c030f69f4.jpeg)
 ### Design 3
-![screenshot 290](https://user-images.githubusercontent.com/46931053/52669519-3d082d00-2f3c-11e9-8686-3b06f0ade0d9.png)
+![WhatsApp Image 2019-03-17 at 22 00 58](https://user-images.githubusercontent.com/46931053/54508921-ab8e3f80-496d-11e9-86fd-536bfb49552f.jpeg)
 
 ### Design 4
 ![whatsapp image 2019-02-18 at 15 06 25 1](https://user-images.githubusercontent.com/46913970/52942547-3260f400-3391-11e9-9eec-fee0635e28cc.jpeg)
