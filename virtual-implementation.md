@@ -37,6 +37,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## Flow char of drawing sys
 ![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
+![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 ![part4_model(1)](https://user-images.githubusercontent.com/46931053/54474005-5800e200-4805-11e9-8c26-7140d9c21d1c.PNG)
 ![part2_model](https://user-images.githubusercontent.com/46931053/54474015-7cf55500-4805-11e9-84d8-545e8e6df90a.PNG)
 ## overall circuit
@@ -44,7 +45,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## over all flow chart of the sys
 ![Screenshot (380)](https://user-images.githubusercontent.com/46931053/54105921-8db75c80-43fa-11e9-9333-f7602f8afc01.png)
 ## 3D model of full sys
-![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
+
 ![3d_model](https://user-images.githubusercontent.com/46931053/54473946-b083af80-4804-11e9-8690-0446eb2b1110.PNG)
 
 ![3d1_model](https://user-images.githubusercontent.com/46931053/54473923-71edf500-4804-11e9-86a9-53388c758d1d.PNG)
