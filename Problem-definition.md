@@ -18,7 +18,7 @@ Q.no|QUESTION|ANSWER|TYPE
 4.|Is it portable?|it is portable.|objective
 6.|For what purpose people use the machine?|It is generally used for traditional drawing of rangoli|function
 7.|How does the machine design rangoli ?|It forms any rangoli design that user wants|function
-8.|What is the area it covers to form rangoli?|2 x 2 feet-sq|constraint
+8.|What is the area it covers to form rangoli?|3 x 3 feet-sq|constraint
 9.|What are the max price of the machine?|It should not exceed 4000 rupees|constraint
 10.|What is the dimension of the machine?|It dimension should be close to 30x20x15 cm(approx)|constraint
 11.|What is the weight of the machine?|It should  be maximum 2 kg |constraint
