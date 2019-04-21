@@ -50,11 +50,11 @@ Design idea no|Objective|score given|justification
 ||accuracy|**|DATUM|
 ||Aesthetically pleasing|**|DATUM|
 4|||
-||interactive|+|due to its wheel motions it can draw straight lines and due to pulley system it can draw curves
-||Easy to use|0|it has proper separated motors of straight lines and curves which give the user some better control on machine
+||interactive|+|due to its wheel motions it can draw straight lines in forward and backward direction and also in form curves due to wheels and and due to its pulley it can draw straight line in left and right direction also
+||Easy to use|0|it has proper separated motors of straight lines both for left/right and forth/backward direction and curves which give the user some better control on machine
 ||Portability|++|the systerm has wheels can be transported easily from one place to other
 ||accuracy|++|its integrated system of different parts gave machine an extraordinary accuracy
-||Aesthetically pleasing|++|its beautiful combination of ropes, pulley and spring makes it aesthetically pleasing
+||Aesthetically pleasing|++|its beautiful combination of pulley belt , pulley , wheels and other thing makes it aesthetically pleasing
 # At last we got to know that the design which gets selected is design no 4.
 ![WhatsApp Image 2019-03-17 at 22 00 58](https://user-images.githubusercontent.com/46931053/54508921-ab8e3f80-496d-11e9-86fd-536bfb49552f.jpeg)
 
