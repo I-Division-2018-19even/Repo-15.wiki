@@ -14,7 +14,7 @@ Rangoli|light and sound energy
 ### 1. Storage
 User|System
 ----|------
-fill Rangoli|indicate when container is empty
+control rangoli falling|when we donot want to fall of rangoli then it will be in funnel and we control its flow by help of servo motor
 ### 2. ON/OFF
 User|System
 ----|------
@@ -25,7 +25,6 @@ User|System
 ----|------
 Give direction instructions of the movement of rangoli dropper|Move accordingly
 Instruction for the opening and closing of dropper valve|opening/closing of valve accordingly
-Instruction for changing colour|colour changes
 ## Function Tree
 ![screenshot 299](https://user-images.githubusercontent.com/46931053/52687910-e91c3900-2f79-11e9-976b-793068ec3da8.png)
 
