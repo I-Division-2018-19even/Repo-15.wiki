@@ -15,6 +15,10 @@ Serial no|part name|Material with which part is made of|Description about the pa
 12.|nuts|-|-|-|-
 13.|bread board||it is use to form connections more easy|1|-
 14.|pulley||it will help to rotate convearbelt|2|-
+15.|acrylic sheet|-|-|-|-
+16.|c clamp|-|-|-|-
+17.|aluminium hallow pipe|-|-|-|-
+18.|nylon pipe|-|-|-|-
 # Moving systerm
 ![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 
