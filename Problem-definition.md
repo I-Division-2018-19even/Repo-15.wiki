@@ -25,7 +25,7 @@ Q.no|QUESTION|ANSWER|TYPE
 12.|How the user will be able to select the colour?|the user can put the colour of his choice.|function
 13.|What does the user decide the pattern?|user can sketch the pattern according to his/her will|function
 14.|How can machine be operated?|it can be operated by receiving indications according to user and moves accordingly|function
-15.|What is the time constrain for which it work properly per use|For 1 hour|constraint
+15.|What is the time constrain for which it work properly per use|For 3 hour|constraint
 
 ### basic survey, customer interaction and requirements
 
