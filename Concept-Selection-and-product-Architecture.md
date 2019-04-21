@@ -76,13 +76,11 @@ sl.no|sub-system|name
 sl.no|Functions|components
 -----|---------|----------
 1.|Energy input|Dc battery supply
-2.|Movement of container|rope,Pulley and spring machanism
+2.|Movement of container|pulley belt,Pulley and wheels machanism
 3.|Storage unit |funnel
 4.|accept signal for on and off|Bluetooth
-5.|indication |LED
-6.|signal send by|Mobile
-7.|Change colour|servo motor
-8.|Micro controller|Audino mega 2560
+5.|signal send by|Mobile
+6.|Micro controller|Audino mega 2560
 # System interaction details table
 ## Sub system 1
 Type of interaction|sub system 2|Sub system 3
