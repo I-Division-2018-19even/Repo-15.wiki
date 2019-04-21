@@ -5,7 +5,7 @@ sl.no|objectives
 2|Easy to use
 3|Portability
 4|Accuracy
-4|Aesthetically pleasing
+5|Aesthetically pleasing
 ## Weightage of stated Objectives
 Objective|Weightage
 ---------|---------
