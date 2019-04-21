@@ -46,12 +46,11 @@ SL.no|Function|Mean 1|Mean 2|Mean 3|Mean 4
 2|Storage unit of rangoli|Funnel|Inclined tray|cuboidal|cylinderical
 3|if accepting signal for on/off|Bluetooth|Wi fi|RF Module|Ardunio
 4|Signal send by|Laptop|Mobile|remote|
-5|Indication after completion|LED|sound beep|Display messege|vibration
-6|input|switch|voice|signal sensor|switch
-7|Motor use |DC motor|servo motor|Ac motor|Stepper motor
-8|Movement of rangoli pen|uniform |step wise|x-y plane|
-9|Micro controller|Aurdino|Rapsberry|ARM prossesser|NXP
-10|Programming language|c language|python|Simulink programme|Arduino
+5|input|switch|voice|signal sensor|switch
+6|Motor use |DC motor|servo motor|Ac motor|Stepper motor
+7|Movement of rangoli pen|uniform |step wise|x-y plane|
+8|Micro controller|Aurdino|Rapsberry|ARM prossesser|NXP
+9|Programming language|c language|python|Simulink programme|Arduino
 ## Conceptual Design(diagram)
 ### Design 1
 ![whatsapp image 2019-02-18 at 15 06 24](https://user-images.githubusercontent.com/46913970/52941861-c762ed80-338f-11e9-8267-5a89c10c8091.jpeg)
