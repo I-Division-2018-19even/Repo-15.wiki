@@ -19,7 +19,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 16.|c clamp|-|-|-|-
 17.|aluminium hallow pipe|-|-|-|-
 18.|nylon pipe|-|-|-|-
-# Moving systerm
+# 1.Moving systerm
 ![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 
 ## flow chart of Moving sys
@@ -29,7 +29,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ![part3_model](https://user-images.githubusercontent.com/46931053/54473982-2556e980-4805-11e9-8ac9-5e20b7fb8484.PNG)
 
 
-## Control Sys
+## 2.Control Sys
 ![dc2_circuit](https://user-images.githubusercontent.com/46931053/54509242-ee9ce280-496e-11e9-8ea9-8169941f5a9f.PNG)
 
 ## Flow chart of control sys
@@ -38,7 +38,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## Drawing part
 
 
-## Flow char of drawing sys
+## 3.Flow char of drawing sys
 ![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
 ![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
