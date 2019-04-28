@@ -36,12 +36,11 @@ Serial no|part name|Material with which part is made of|Description about the pa
 
 ## Flow chart of control sys
 ![Screenshot (375)](https://user-images.githubusercontent.com/46931053/54105385-e71e8c00-43f8-11e9-8ec7-a38bf43bbd45.png)
-## circuit dig of control sys
-![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
-## 3D model of drawing sub sys
 
 
 ## 3.Flow char of drawing sys
+### circuit dig of control sys
+![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 ![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
 
