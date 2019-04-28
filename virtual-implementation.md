@@ -35,7 +35,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## Flow chart of control sys
 ![Screenshot (375)](https://user-images.githubusercontent.com/46931053/54105385-e71e8c00-43f8-11e9-8ec7-a38bf43bbd45.png)
 
-## Drawing part
+## 3D model of drawing sub sys
 
 
 ## 3.Flow char of drawing sys
