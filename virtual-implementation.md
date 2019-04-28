@@ -20,6 +20,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 17.|aluminium hallow pipe|-|-|-|-
 18.|nylon pipe|-|-|-|-
 # 1.Moving systerm
+## circuit dig of moving sys
 ![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 
 ## flow chart of Moving sys
@@ -30,18 +31,20 @@ Serial no|part name|Material with which part is made of|Description about the pa
 
 
 ## 2.Control Sys
+### circuit dig of control sys
 ![dc2_circuit](https://user-images.githubusercontent.com/46931053/54509242-ee9ce280-496e-11e9-8ea9-8169941f5a9f.PNG)
 
 ## Flow chart of control sys
 ![Screenshot (375)](https://user-images.githubusercontent.com/46931053/54105385-e71e8c00-43f8-11e9-8ec7-a38bf43bbd45.png)
-
+## circuit dig of control sys
+![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 ## 3D model of drawing sub sys
 
 
 ## 3.Flow char of drawing sys
 ![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
-![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
+
 ![part4_model(1)](https://user-images.githubusercontent.com/46931053/54474005-5800e200-4805-11e9-8c26-7140d9c21d1c.PNG)
 ![part2_model](https://user-images.githubusercontent.com/46931053/54474015-7cf55500-4805-11e9-84d8-545e8e6df90a.PNG)
 ## overall circuit
