@@ -39,9 +39,9 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ## 3d model of control sys
 
 ## 3.drawing sys
-### circuit dig of control sys
+### circuit dig of drawing sys
 ![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
-## circuit dig of drawing sys
+## flow chart of drawing sys
 ![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
 ## 3D model of drawing sys
 
