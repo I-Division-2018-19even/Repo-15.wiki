@@ -11,4 +11,4 @@ This rangoli drawing machine can draw the design at particular given time.This m
 There are many products in the market that sells various rangoli drawing machines like stencils,any other bot,or rangoli drawing pen etc.This type of product available in the market are made of plastics or any other which are of not good materials and also not eco friendly .This type of machine or materials available in market do not run for long period of time.This type of machine does not ensure the safety of the children .
 
 ### HOW DOES OUR PROJECT OVERCOME THE DRAWBACK OF THE EXISTING SOLUTION
-The model that we have built can be easily controlled through the program uploaded to the arduino.Our model can run over atleast 3 hours.Our product is eco-friendly .Our model consists of materials which can be used by children also.
+The model that we have built can be easily controlled through the mobile app.Our model can run over atleast 3 hours.Our product is eco-friendly .Our model can used by anyone .It is easily portable.
