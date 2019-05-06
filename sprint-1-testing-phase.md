@@ -1,3 +1,4 @@
 # Functionality test report
 function|PLANNED INPUTS FOR THE FUNCTION|TEST PROCEDURE FOR CHECKING FUNCTION|EXPECTED OUTPUT FOR THE FUNCTION|ACTUAL OUTPUT AFTER TESTING|PASS/FAIL
 --------|-------------------------------|------------------------------------|--------------------------------|--------------------------|---------
+1|command to operate the forward,backward,left,right movement of dc motors|give different input to check whether the movement of the wheels attached to the motors without getting stuck at any point| move freely as per given input|the movement was not completely as free as expected nuts to be titned|pass
