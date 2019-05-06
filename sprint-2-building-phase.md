@@ -10,9 +10,9 @@
 * 2 channel relay
 ## interaction aspect detail
 ### energy interaction
-* stepper motor and 2 channel relay was supplied with 12V power
+* servo motor and 2 channel relay was supplied with 12V power
 ### data interaction
-* stepper motor and 2 channel relay was sent data from aurdino about required movement and to control the input was given from MIT app we have built.
+* servo motor and 2 channel relay was sent data from aurdino about required movement and to control the input was given from MIT app we have built.
 ## code
 #include<Servo.h>
 
