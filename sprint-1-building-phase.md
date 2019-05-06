@@ -9,10 +9,10 @@
 * 2 dummy shaft
 
 ## interaction aspect details
-# ENERGY INTERACTION 
-*Both the dc motors had to be given 12v supply 
-#DATA INTERACTION
-*The motors have to be given instructions when to be in motion and in which direction
+### ENERGY INTERACTION 
+* Both the dc motors had to be given 12v supply 
+### DATA INTERACTION
+* The motors have to be given instructions when to be in motion and in which direction
 
 ## code
 
