@@ -1,1 +1,3 @@
 # Functionality test report
+function|PLANNED INPUTS FOR THE FUNCTION|TEST PROCEDURE FOR CHECKING FUNCTION|EXPECTED OUTPUT FOR THE FUNCTION|ACTUAL OUTPUT AFTER TESTING|PASS/FAIL
+--------|-------------------------------|------------------------------------|--------------------------------|--------------------------|---------
