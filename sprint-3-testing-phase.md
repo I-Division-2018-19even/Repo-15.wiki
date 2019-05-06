@@ -1,3 +1,4 @@
 # Functionality test report
 function|PLANNED INPUTS FOR THE FUNCTION|TEST PROCEDURE FOR CHECKING FUNCTION|EXPECTED OUTPUT FOR THE FUNCTION|ACTUAL OUTPUT AFTER TESTING|PASS/FAIL
 --------|-------------------------------|------------------------------------|--------------------------------|--------------------------|---------
+1|command to operate the dropper|move front, back ,clock wise and counter clock wise motion of the pulley|given different of input and check its movement freely without getting stuck and move accurately| move accordingly freely for given input|the movement was perfect without any expected movement|pass
