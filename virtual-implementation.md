@@ -43,7 +43,7 @@ Serial no|part name|Material with which part is made of|Description about the pa
 ### circuit dig of drawing sys
 ![dc1_circuit](https://user-images.githubusercontent.com/46931053/54509173-a67dc000-496e-11e9-9401-f7ad83f2a531.PNG)
 ## flow chart of drawing sys
-![Screenshot (391)](https://user-images.githubusercontent.com/46931053/54473713-8977ae80-4801-11e9-89ea-59ffb37fae91.png)
+![Screenshot (465)](https://user-images.githubusercontent.com/46931053/57207410-29c0a700-6feb-11e9-96f6-4fed55a19800.png)
 ## 3D model of drawing sys
 
 ![part4_model(1)](https://user-images.githubusercontent.com/46931053/54474005-5800e200-4805-11e9-8c26-7140d9c21d1c.PNG)
